@@ -1,23 +1,26 @@
 {
   "development": {
     "username": "postgres",
-    "password": "Leonardo102019.",
+    "password": "jorge",
     "database": "examen",
     "host": "127.0.0.1",
+    "port": 2004,
     "dialect": "postgres"
   },
   "test": {
     "username": "postgres",
-    "password": "postgres",
+    "password": "jorge",
     "database": "examen",
     "host": "127.0.0.1",
+    "port": 2004,
     "dialect": "postgres"
   },
   "production": {
     "username": "postgres",
-    "password": "postgres",
+    "password": "jorge",
     "database": "examen",
     "host": "127.0.0.1",
+    "port": 2004,
     "dialect": "postgres"
   }
 }
