@@ -6,7 +6,7 @@ reorganizando correctamente la estructura y responsabilidades del sistema.
 
 ## Pasos a seguir
 
-- Clonar el repositorio desde la siguiente URL: {URL}
+- Clonar el repositorio desde la siguiente URL: [{URL}](https://github.com/jgsotog/Examen_2P.git)
 - Crear una nueva rama con el nombre: `examen_nombre_apellido`
 - Analizar el proyecto actual (arquitectura monolitica).
 - Reorganizar el codigo aplicando arquitectura por capas.
